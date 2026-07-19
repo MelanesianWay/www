@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<!--
+  ========================================================================
+  BEFORE YOU PUBLISH — one thing to change:
+  Replace every instance of  https://melanesianway.example  below with your
+  real address (e.g. https://muitech.net/melanesian-way/ or your GitHub
+  Pages URL). It appears in the <link rel="canonical">, the Open Graph
+  tags, the Twitter tags, and the JSON-LD block. That's the only edit the
+  social-share previews and search engines need. — soxx
+  ========================================================================
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>The Melanesian Way — Bernard Narokobi, in one reading</title>
+<meta name="description" content="A guided, absorbable reading of Bernard Narokobi's The Melanesian Way (1980) — the philosophy that helped name a nation. Five core ideas, the Constitution it shaped, and an honest reckoning, in about eight minutes." />
+<meta name="keywords" content="Melanesian Way, Bernard Narokobi, Papua New Guinea, Melanesian philosophy, Pacific philosophy, integral human development, Lo Bilong Yumi Yet, PNG Constitution, decolonisation" />
+<meta name="author" content="soxx — Kreative Savages" />
+<meta name="theme-color" content="#161210" />
+<link rel="canonical" href="https://melanesianway.example/" />
+
+<!-- Favicons -->
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23161210'/%3E%3Cpath d='M32 6 L58 32 L32 58 L6 32 Z' fill='none' stroke='%23f4a814' stroke-width='3'/%3E%3Cpath d='M32 15 L49 32 L32 49 L15 32 Z' fill='%230e7c86'/%3E%3Cpath d='M32 22 L42 32 L32 42 L22 32 Z' fill='%23e8481f'/%3E%3Ccircle cx='32' cy='32' r='3.4' fill='%23f5ecd9'/%3E%3C/svg%3E" />
+<link rel="apple-touch-icon" href="favicon.svg" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="The Melanesian Way" />
+<meta property="og:title" content="The Melanesian Way — Bernard Narokobi, in one reading" />
+<meta property="og:description" content="The philosophy that helped name a nation. Five core ideas, the Constitution it shaped, and an honest reckoning — an absorbable reading in about eight minutes." />
+<meta property="og:url" content="https://melanesianway.example/" />
+<meta property="og:image" content="https://melanesianway.example/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="The Melanesian Way — Bernard Narokobi, framed by a Pacific pattern band." />
+<meta property="og:locale" content="en_PG" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="The Melanesian Way — Bernard Narokobi, in one reading" />
+<meta name="twitter:description" content="A whole people already had a philosophy. Narokobi gave it a name. Read the essentials in about eight minutes." />
+<meta name="twitter:image" content="https://melanesianway.example/og-image.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The Melanesian Way — Bernard Narokobi, in one reading",
+  "description": "A guided, absorbable reading of Bernard Narokobi's The Melanesian Way (1980): its five core ideas, the PNG Constitution it shaped, the critiques it drew, and its Pacific legacy.",
+  "inLanguage": "en",
+  "url": "https://melanesianway.example/",
+  "image": "https://melanesianway.example/og-image.png",
+  "author": { "@type": "Person", "name": "soxx", "affiliation": "Kreative Savages" },
+  "about": [
+    {
+      "@type": "Book",
+      "name": "The Melanesian Way",
+      "author": { "@type": "Person", "name": "Bernard Narokobi" },
+      "datePublished": "1980",
+      "publisher": "Institute of Papua New Guinea Studies"
+    },
+    {
+      "@type": "Person",
+      "name": "Bernard Mullu Narokobi",
+      "birthDate": "1943",
+      "deathDate": "2010-03",
+      "birthPlace": "Wautogik, East Sepik Province, Papua New Guinea",
+      "nationality": "Papua New Guinean",
+      "jobTitle": "Jurist, philosopher, politician"
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --ink:#1d1712;         /* carved-wood ink — text on light */
+    --sand:#f5ecd9;        /* tapa bone — main canvas */
+    --sand-deep:#ecdfc4;   /* panel / raised cloth */
+    --night:#161210;       /* dark carved wood */
+    --night-2:#231a13;     /* raised dark panel */
+    --flame:#e8481f;       /* hibiscus flame — primary accent */
+    --gold:#f4a814;        /* bilas gold */
+    --lagoon:#0e7c86;      /* lagoon teal */
+    --clay:#8a2f1e;        /* deep earth red */
+    --fern:#3f6d3a;        /* leaf green, used sparingly */
+
+    --measure:66ch;
+    --edge:clamp(1.25rem, 5vw, 4rem);
+
+    --f-display:"Bricolage Grotesque", system-ui, sans-serif;
+    --f-read:"Newsreader", Georgia, serif;
+    --f-mono:"DM Mono", ui-monospace, monospace;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} }
+
+  body{
+    margin:0;
+    background:var(--sand);
+    color:var(--ink);
+    font-family:var(--f-read);
+    font-size:clamp(1.05rem, 0.6rem + 0.9vw, 1.22rem);
+    line-height:1.66;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+
+  .wrap{ width:min(72rem, 100%); margin-inline:auto; padding-inline:var(--edge); }
+  .read{ max-width:var(--measure); }
+
+  /* ---- eyebrow / labels ---- */
+  .eyebrow{
+    font-family:var(--f-mono);
+    font-size:.72rem;
+    letter-spacing:.28em;
+    text-transform:uppercase;
+    font-weight:500;
+    display:inline-flex; align-items:center; gap:.7em;
+  }
+  .eyebrow::before{
+    content:""; width:2.2em; height:2px; background:var(--flame); display:inline-block;
+  }
+
+  /* ---- headings ---- */
+  h1,h2,h3{ font-family:var(--f-display); font-weight:800; line-height:1.02; margin:0; }
+  h2{ font-size:clamp(1.9rem, 1rem + 3.4vw, 3.3rem); letter-spacing:-.01em; }
+  h3{ font-size:clamp(1.25rem, 0.9rem + 1.2vw, 1.6rem); font-weight:700; letter-spacing:-.005em; }
+  p{ margin:0 0 1.15rem; }
+  strong{ font-weight:600; }
+  em{ font-style:italic; }
+  a{ color:var(--clay); text-underline-offset:3px; text-decoration-thickness:1px; }
+  a:hover{ color:var(--flame); }
+
+  /* ============ HERO ============ */
+  .hero{
+    position:relative;
+    background:var(--night);
+    color:var(--sand);
+    padding:clamp(4.5rem,10vw,8rem) 0 0;
+    overflow:hidden;
+  }
+  .hero__glow{
+    position:absolute; inset:-20% -10% auto -10%; height:70%;
+    background:
+      radial-gradient(60% 90% at 78% 8%, rgba(244,168,20,.20), transparent 60%),
+      radial-gradient(55% 80% at 12% 30%, rgba(14,124,134,.22), transparent 62%);
+    pointer-events:none;
+  }
+  .hero .wrap{ position:relative; z-index:2; }
+  .hero__eyebrow{ color:var(--gold); }
+  .hero__eyebrow::before{ background:var(--gold); }
+
+  .hero h1{
+    font-size:clamp(3rem, 1rem + 12vw, 8.5rem);
+    letter-spacing:-.02em;
+    margin:1.4rem 0 0;
+    line-height:.92;
+  }
+  .hero h1 .flame{ color:var(--flame); }
+  .hero h1 .stroke{
+    color:transparent;
+    -webkit-text-stroke:2px var(--gold);
+  }
+  .hero__thesis{
+    font-family:var(--f-read);
+    font-style:italic;
+    font-size:clamp(1.25rem, 0.8rem + 1.6vw, 1.9rem);
+    line-height:1.35;
+    color:#f2e6cf;
+    max-width:24ch;
+    margin:1.8rem 0 0;
+  }
+  .hero__sub{
+    max-width:52ch;
+    color:#cdbfa6;
+    margin:1.4rem 0 0;
+    font-size:1.02rem;
+  }
+  .hero__meta{
+    display:flex; flex-wrap:wrap; gap:.6rem 1.4rem;
+    margin:2.2rem 0 0;
+    font-family:var(--f-mono); font-size:.74rem; letter-spacing:.06em;
+    color:#a2946f;
+  }
+  .hero__meta span{ display:inline-flex; align-items:center; gap:.5em; }
+  .hero__meta span::before{ content:""; width:6px; height:6px; background:var(--lagoon); transform:rotate(45deg); }
+
+  /* pattern band component (SVG tiled) */
+  .band{ display:block; width:100%; height:clamp(34px,6vw,54px); }
+  .band--hero{ margin-top:clamp(3rem,7vw,5rem); }
+
+  /* ============ SECTIONS ============ */
+  section{ padding-block:clamp(3.5rem,8vw,6.5rem); }
+  .chapter-label{
+    font-family:var(--f-mono);
+    font-weight:500;
+    color:var(--flame);
+    letter-spacing:.2em;
+    font-size:.78rem;
+    text-transform:uppercase;
+    display:flex; align-items:baseline; gap:.9rem;
+    margin-bottom:1.1rem;
+  }
+  .chapter-label .num{
+    font-family:var(--f-display); font-weight:800; font-size:1.5rem;
+    color:var(--ink); letter-spacing:0; line-height:1;
+  }
+  .lede{ font-size:1.16em; }
+
+  .on-night{ background:var(--night); color:var(--sand); }
+  .on-night h2{ color:var(--sand); }
+  .on-night .chapter-label{ color:var(--gold); }
+  .on-night .chapter-label .num{ color:var(--sand); }
+  .on-night a{ color:var(--gold); }
+
+  .kicker{ margin-top:1.6rem; }
+
+  /* ---- The five pillars ---- */
+  .pillars{ display:grid; gap:1.1rem; margin-top:2.4rem; }
+  @media(min-width:720px){ .pillars{ grid-template-columns:1fr 1fr; } }
+  .pillar{
+    position:relative;
+    background:var(--sand-deep);
+    border:1px solid rgba(29,23,18,.12);
+    border-radius:14px;
+    padding:1.7rem 1.6rem 1.75rem;
+    overflow:hidden;
+    transition:transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s;
+  }
+  .pillar:hover{ transform:translateY(-4px); box-shadow:0 18px 40px -22px rgba(29,23,18,.5); }
+  .pillar__no{
+    font-family:var(--f-display); font-weight:800;
+    font-size:1.05rem; letter-spacing:.02em;
+    color:var(--sand); background:var(--flame);
+    width:2.3rem; height:2.3rem; border-radius:8px;
+    display:grid; place-items:center; margin-bottom:1rem;
+  }
+  .pillar:nth-child(2) .pillar__no{ background:var(--lagoon); }
+  .pillar:nth-child(3) .pillar__no{ background:var(--gold); color:var(--ink); }
+  .pillar:nth-child(4) .pillar__no{ background:var(--clay); }
+  .pillar:nth-child(5) .pillar__no{ background:var(--fern); }
+  .pillar h3{ margin-bottom:.5rem; }
+  .pillar p{ margin:0; font-size:1rem; line-height:1.6; }
+  .pillar__tok{
+    display:inline-block; margin-top:.9rem;
+    font-family:var(--f-mono); font-size:.72rem; letter-spacing:.04em;
+    color:var(--clay);
+  }
+  .pillar--wide{ grid-column:1/-1; }
+
+  /* ---- man / facts strip ---- */
+  .facts{
+    display:grid; gap:1.2rem 2rem; margin-top:2.2rem;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    border-top:1px solid rgba(245,236,217,.18);
+    padding-top:1.8rem;
+  }
+  .fact dt{ font-family:var(--f-mono); font-size:.7rem; letter-spacing:.16em; text-transform:uppercase; color:var(--gold); }
+  .fact dd{ margin:.35rem 0 0; font-family:var(--f-display); font-weight:700; font-size:1.12rem; line-height:1.15; }
+  .fact dd small{ display:block; font-family:var(--f-read); font-weight:400; font-size:.82rem; color:#bdb097; margin-top:.15rem; }
+
+  /* ---- pull quote ---- */
+  .pull{
+    margin:2.6rem 0 0; padding:1.8rem 0 0;
+    border-top:2px solid var(--flame);
+    font-family:var(--f-read); font-style:italic;
+    font-size:clamp(1.35rem,1rem+1.8vw,2rem); line-height:1.32;
+    max-width:30ch;
+  }
+  .pull cite{ display:block; margin-top:1rem; font-style:normal; font-family:var(--f-mono); font-size:.76rem; letter-spacing:.1em; color:var(--lagoon); }
+
+  /* ---- critiques ---- */
+  .crit{ display:grid; gap:1rem; margin-top:2.2rem; }
+  @media(min-width:640px){ .crit{ grid-template-columns:repeat(3,1fr); } }
+  .crit__item{ border-left:3px solid var(--gold); padding:.2rem 0 .2rem 1.1rem; }
+  .crit__item h3{ font-size:1.08rem; margin-bottom:.4rem; }
+  .crit__item p{ font-size:.96rem; margin:0; color:#3a2f26; }
+  .on-night .crit__item p{ color:#cdbfa6; }
+
+  /* ---- other works ---- */
+  .works{ display:grid; gap:1rem; margin-top:2.2rem; }
+  @media(min-width:720px){ .works{ grid-template-columns:repeat(3,1fr); } }
+  .work{
+    background:var(--sand-deep); border-radius:12px; padding:1.4rem;
+    border:1px solid rgba(29,23,18,.1);
+  }
+  .work .yr{ font-family:var(--f-mono); font-size:.72rem; letter-spacing:.12em; color:var(--flame); }
+  .work h3{ font-size:1.12rem; margin:.5rem 0 .5rem; }
+  .work p{ margin:0; font-size:.94rem; line-height:1.55; color:#3a2f26; }
+  .work em{ font-style:italic; }
+
+  /* ---- legacy names ---- */
+  .trio{ display:grid; gap:1.4rem; margin-top:2.2rem; }
+  @media(min-width:720px){ .trio{ grid-template-columns:repeat(3,1fr); } }
+  .name{ text-align:left; }
+  .name b{ display:block; font-family:var(--f-display); font-weight:800; font-size:1.25rem; color:var(--gold); }
+  .name span{ font-family:var(--f-mono); font-size:.72rem; letter-spacing:.08em; color:#a2946f; }
+  .name p{ margin:.5rem 0 0; font-size:.96rem; color:#cdbfa6; }
+
+  /* ---- closing ---- */
+  .close{ text-align:center; }
+  .close .wrap{ max-width:44rem; }
+  .close h2{ margin-bottom:1.2rem; }
+  .close p{ color:#cdbfa6; max-width:52ch; margin-inline:auto; }
+  .btnrow{ display:flex; flex-wrap:wrap; gap:.9rem; justify-content:center; margin-top:2rem; }
+  .btn{
+    font-family:var(--f-mono); font-size:.8rem; letter-spacing:.08em; text-transform:uppercase;
+    text-decoration:none; padding:.85rem 1.4rem; border-radius:999px;
+    border:1.5px solid var(--gold); color:var(--night); background:var(--gold);
+    transition:transform .2s, background .2s, color .2s;
+  }
+  .btn:hover{ transform:translateY(-2px); }
+  .btn--ghost{ background:transparent; color:var(--gold); }
+  .btn--ghost:hover{ background:var(--gold); color:var(--night); }
+
+  /* ---- footer ---- */
+  footer{ background:#100c09; color:#8b7d63; padding-block:clamp(2.5rem,6vw,4rem); font-size:.86rem; }
+  footer .grid{ display:grid; gap:2rem; }
+  @media(min-width:760px){ footer .grid{ grid-template-columns:1.4fr 1fr 1fr; } }
+  footer h4{ font-family:var(--f-mono); font-size:.7rem; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); margin:0 0 .9rem; font-weight:500; }
+  footer a{ color:#c4b699; }
+  footer a:hover{ color:var(--gold); }
+  footer .src{ font-size:.8rem; line-height:1.5; }
+  footer .src li{ margin-bottom:.5rem; list-style:none; }
+  footer ul{ padding:0; margin:0; }
+  .colophon{ margin-top:2.4rem; padding-top:1.4rem; border-top:1px solid rgba(196,182,153,.16); display:flex; flex-wrap:wrap; gap:.6rem 1.4rem; align-items:center; justify-content:space-between; }
+  .colophon .mark{ display:flex; align-items:center; gap:.7rem; font-family:var(--f-display); font-weight:800; color:var(--sand); letter-spacing:-.01em; }
+  .colophon .mark svg{ width:26px; height:26px; }
+
+  /* ---- reveal ---- */
+  .reveal{ opacity:0; transform:translateY(22px); transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+  .reveal.in{ opacity:1; transform:none; }
+  @media (prefers-reduced-motion: reduce){ .reveal{ opacity:1; transform:none; transition:none; } }
+
+  :focus-visible{ outline:3px solid var(--lagoon); outline-offset:3px; border-radius:4px; }
+  ::selection{ background:var(--flame); color:var(--sand); }
+</style>
+</head>
+<body>
+
+<!-- reusable pattern band definition (hidden) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <pattern id="tapa" x="0" y="0" width="120" height="54" patternUnits="userSpaceOnUse">
+      <rect width="120" height="54" fill="#161210"/>
+      <!-- centre diamonds -->
+      <path d="M60 6 L84 27 L60 48 L36 27 Z" fill="none" stroke="#f4a814" stroke-width="2.5"/>
+      <path d="M60 15 L72 27 L60 39 L48 27 Z" fill="#e8481f"/>
+      <circle cx="60" cy="27" r="3" fill="#f5ecd9"/>
+      <!-- side chevrons -->
+      <path d="M0 27 L14 13 M0 27 L14 41" stroke="#0e7c86" stroke-width="2.5" fill="none"/>
+      <path d="M120 27 L106 13 M120 27 L106 41" stroke="#0e7c86" stroke-width="2.5" fill="none"/>
+      <path d="M24 27 L36 27 M84 27 L96 27" stroke="#f4a814" stroke-width="2" fill="none"/>
+      <!-- dots -->
+      <circle cx="18" cy="8" r="2.4" fill="#f4a814"/>
+      <circle cx="102" cy="8" r="2.4" fill="#f4a814"/>
+      <circle cx="18" cy="46" r="2.4" fill="#e8481f"/>
+      <circle cx="102" cy="46" r="2.4" fill="#e8481f"/>
+    </pattern>
+  </defs>
+</svg>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="wrap reveal in">
+    <span class="eyebrow hero__eyebrow">Pacific philosophy · Papua New Guinea</span>
+    <h1>The<br><span class="flame">Melanesian</span><br><span class="stroke">Way</span></h1>
+    <p class="hero__thesis">A whole people already had a philosophy — Bernard Narokobi simply gave it a name.</p>
+    <p class="hero__sub">First written as a handful of newspaper pages on the eve of independence, it became the book that argued Papua New Guinea should build its future as itself — not as a copy of anywhere else. Here is the whole idea, in one reading.</p>
+    <div class="hero__meta">
+      <span>Bernard Narokobi · 1943–2010</span>
+      <span>First published 1980</span>
+      <span>A guided reading · ~8 min</span>
+    </div>
+  </div>
+  <svg class="band band--hero" preserveAspectRatio="none" viewBox="0 0 1200 54" aria-hidden="true"><rect width="1200" height="54" fill="url(#tapa)"/></svg>
+</header>
+
+<!-- ================= I · ORIGIN ================= -->
+<section>
+  <div class="wrap read reveal">
+    <p class="chapter-label"><span class="num">I</span> Where it began</p>
+    <h2>Seventeen pages that helped name a nation</h2>
+    <p class="lede kicker">In the mid-1970s, as Papua New Guinea prepared to leave Australian rule, a young lawyer named Bernard Narokobi wrote a short essay. It ran in newspapers across Melanesia and it argued something quietly radical.</p>
+    <p>Melanesians, he wrote, were not an empty slate waiting to be filled by Western civilisation. They were the bearers of a coherent way of seeing the world — a philosophy of relationships, land, spirit and community that was already whole, already theirs. The task of independence was not to import a self, but to trust the one that was already there.</p>
+    <p>Collected and expanded, the essay became <em>The Melanesian Way</em>, published in 1980 by the Institute of Papua New Guinea Studies. It grew into one of the region's most influential books — read far beyond PNG, in Vanuatu, the Solomons, New Caledonia and among those still fighting for a free West Papua.</p>
+  </div>
+</section>
+
+<svg class="band" preserveAspectRatio="none" viewBox="0 0 1200 54" aria-hidden="true"><rect width="1200" height="54" fill="url(#tapa)"/></svg>
+
+<!-- ================= II · THE MAN ================= -->
+<section class="on-night">
+  <div class="wrap reveal">
+    <p class="chapter-label"><span class="num">II</span> The man</p>
+    <h2>Bernard Mullu Narokobi</h2>
+    <div class="read">
+      <p class="lede kicker">Jurist, philosopher, poet, politician — and one of the few people who can be said to have had a hand in writing his country into existence.</p>
+      <p>Born around 1943 in Wautogik village, East Sepik, Narokobi studied law at the University of Sydney and returned home as PNG was preparing for independence. He was recruited as permanent consultant to the Constitutional Planning Committee, chaired by his former schoolteacher — and future first Prime Minister — Michael Somare. Narokobi thus helped shape the 1975 Constitution itself.</p>
+      <p>He went on to serve three terms as Member for Wewak, as Minister of Justice, as Speaker of Parliament, and finally as High Commissioner to New Zealand, where he died in 2010. A devout Catholic and a lifelong advocate for human rights and for West Papua, he was named by <em>The Guardian</em> among Papua New Guinea's living national icons.</p>
+    </div>
+    <dl class="facts">
+      <div class="fact"><dt>Born</dt><dd>c. 1943<small>Wautogik, East Sepik</small></dd></div>
+      <div class="fact"><dt>Trained</dt><dd>Law, Sydney<small>LLB, 1972</small></dd></div>
+      <div class="fact"><dt>Nation-building</dt><dd>1975 Constitution<small>CPC permanent consultant</small></dd></div>
+      <div class="fact"><dt>In office</dt><dd>MP for Wewak<small>Justice · Speaker · Diplomat</small></dd></div>
+      <div class="fact"><dt>Died</dt><dd>March 2010<small>High Commissioner to NZ</small></dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ================= III · THE CORE IDEA ================= -->
+<section>
+  <div class="wrap reveal">
+    <p class="chapter-label"><span class="num">III</span> The core idea</p>
+    <h2>Five convictions the whole book rests on</h2>
+    <p class="lede kicker read">Strip away the detail and <em>The Melanesian Way</em> comes down to five beliefs about what a good human life looks like — and why the Melanesian answer deserves to stand on its own terms.</p>
+
+    <div class="pillars">
+      <article class="pillar">
+        <div class="pillar__no">1</div>
+        <h3>The person is a community</h3>
+        <p>You are not a lone individual who happens to have relatives. You come into being <em>through</em> kin, clan and obligation. Identity is relational — the opposite of the isolated Western self. To be a person is to belong.</p>
+        <span class="pillar__tok">wanpela man i no inap stap wanpis</span>
+      </article>
+
+      <article class="pillar">
+        <div class="pillar__no">2</div>
+        <h3>Land is a relative, not a commodity</h3>
+        <p>Ground is not real estate. It is ancestry, memory and identity — a living relationship carrying duties in both directions. To alienate land carelessly is not a bad deal; it is a wound to who you are.</p>
+        <span class="pillar__tok">graun em i papa, i no maket</span>
+      </article>
+
+      <article class="pillar">
+        <div class="pillar__no">3</div>
+        <h3>The sacred runs through everything</h3>
+        <p>There is no wall between the holy and the everyday. Narokobi — himself a devout Catholic — argued that Melanesian spirituality need not be erased by Christianity but could deepen and indigenise it. The spirit is woven into ordinary life.</p>
+        <span class="pillar__tok">spirit i stap insait long olgeta samting</span>
+      </article>
+
+      <article class="pillar">
+        <div class="pillar__no">4</div>
+        <h3>Custom is living law</h3>
+        <p>Indigenous custom is not folklore to be tolerated beneath "real" law. It is a legitimate, evolving legal order in its own right — one the modern state should build upon rather than override. <em>Lo bilong yumi yet</em>: our own law.</p>
+        <span class="pillar__tok">kastom em i lo tru, i no stori nating</span>
+      </article>
+
+      <article class="pillar pillar--wide">
+        <div class="pillar__no">5</div>
+        <h3>Develop on your own terms — the whole person</h3>
+        <p>Progress does not mean imitating the West wholesale. Melanesians are contributors to world civilisation, not passive receivers of it. Real development lifts the <em>total</em> person — spiritual, communal, cultural and material together — with dignity and self-reliance at the centre. This is the seed of what PNG would call <strong>integral human development</strong>.</p>
+        <span class="pillar__tok">divelopmen i mas kamap long pasin bilong yumi yet</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<svg class="band" preserveAspectRatio="none" viewBox="0 0 1200 54" aria-hidden="true"><rect width="1200" height="54" fill="url(#tapa)"/></svg>
+
+<!-- ================= IV · CONSTITUTION ================= -->
+<section class="on-night">
+  <div class="wrap reveal">
+    <p class="chapter-label"><span class="num">IV</span> From essay to nation</p>
+    <h2>When a philosophy became founding law</h2>
+    <div class="read">
+      <p class="lede kicker">Most books of philosophy influence how people think. This one helped decide how a country would be governed.</p>
+      <p>Through Narokobi's work on the Constitutional Planning Committee, the spirit of <em>The Melanesian Way</em> flowed directly into Papua New Guinea's <strong>National Goals and Directive Principles</strong> — the values that open the 1975 Constitution. The first goal, <strong>integral human development</strong>, asks that every person be freed to develop as a whole human being. Others call for equality, national sovereignty and self-reliance, the wise use of natural resources and environment, and for the nation to grow through <em>Papua New Guinean ways</em>.</p>
+      <p>It is a rare thing: an indigenous philosophy written not into a manifesto but into the founding law of a modern state.</p>
+    </div>
+    <blockquote class="pull">
+      He gave his life to a legal order that carries <span style="color:var(--flame)">Melanesian values</span> inside it.
+      <cite>— Michael Somare, tribute, 2010</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ================= V · CRITIQUES ================= -->
+<section>
+  <div class="wrap reveal">
+    <p class="chapter-label"><span class="num">V</span> An honest reckoning</p>
+    <h2>The questions the idea still faces</h2>
+    <p class="lede kicker read">A living idea earns honest scrutiny, and scholars — Ton Otto and Stephanie Lawson among them — have pressed <em>The Melanesian Way</em> hard. Taking the critiques seriously is part of taking Narokobi seriously.</p>
+    <div class="crit">
+      <div class="crit__item">
+        <h3>Is it too slippery?</h3>
+        <p>"The Melanesian Way" resists a tight definition. Its openness is part of its power — but critics argue an idea that can mean almost anything risks meaning too little.</p>
+      </div>
+      <div class="crit__item">
+        <h3>Does it flatten difference?</h3>
+        <p>"Melanesia" is itself a colonial-era label stretched across enormous cultural diversity. A single "way" can romanticise or smooth over the very differences it claims to honour.</p>
+      </div>
+      <div class="crit__item">
+        <h3>Whose agenda does it serve?</h3>
+        <p>Because it is elastic, the idea has been invoked for many political ends — some far from Narokobi's own. A unifying vision can also be a convenient banner.</p>
+      </div>
+    </div>
+    <p class="kicker read">None of this cancels the book. It shows why, decades on, people are still arguing with it — the surest sign a text is alive.</p>
+  </div>
+</section>
+
+<svg class="band" preserveAspectRatio="none" viewBox="0 0 1200 54" aria-hidden="true"><rect width="1200" height="54" fill="url(#tapa)"/></svg>
+
+<!-- ================= VI · OTHER WORKS ================= -->
+<section class="on-night">
+  <div class="wrap reveal">
+    <p class="chapter-label"><span class="num">VI</span> Beyond the one book</p>
+    <h2>The wider work</h2>
+    <p class="lede kicker read">The Melanesian Way was the opening statement of a lifelong project. Narokobi kept returning to the same questions — custom, law, leadership and belonging — in different forms.</p>
+    <div class="works">
+      <div class="work">
+        <span class="yr">1980</span>
+        <h3><em>The Melanesian Way</em></h3>
+        <p>The founding text. Grown from a newspaper essay into the region's touchstone on indigenous philosophy and identity.</p>
+      </div>
+      <div class="work">
+        <span class="yr">1989</span>
+        <h3><em>Lo Bilong Yumi Yet</em></h3>
+        <p>"Our Own Law" — on law and custom in Melanesia. First issued as <em>Law and Custom in Melanesia</em>; his fullest case for custom as a living legal order.</p>
+      </div>
+      <div class="work">
+        <span class="yr">Essays &amp; fiction</span>
+        <h3><em>Life &amp; Leadership</em>, <em>Two Seasons</em></h3>
+        <p><em>Life and Leadership in Melanesia</em> extends the philosophy to public life; <em>Two Seasons</em>, a short work of fiction, shows the poet behind the jurist.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VII · LEGACY ================= -->
+<section class="on-night" style="padding-top:0;">
+  <div class="wrap reveal">
+    <p class="chapter-label"><span class="num">VII</span> The legacy</p>
+    <h2>A voice of the Pacific</h2>
+    <p class="lede kicker read">Historians now place Narokobi in a small company of thinkers who imagined an independent Pacific on its own terms — theorists of what one calls Oceanic modernity.</p>
+    <div class="trio">
+      <div class="name">
+        <b>Bernard Narokobi</b>
+        <span>Papua New Guinea</span>
+        <p>The Melanesian Way — philosophy woven into a nation's founding law.</p>
+      </div>
+      <div class="name">
+        <b>Epeli Hau‘ofa</b>
+        <span>Tonga / Fiji</span>
+        <p>"Our Sea of Islands" — the Pacific reimagined as a vast, connected ocean, not scattered specks.</p>
+      </div>
+      <div class="name">
+        <b>Jean-Marie Tjibaou</b>
+        <span>New Caledonia (Kanaky)</span>
+        <p>Kanak identity and the long struggle for dignity and self-determination.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg class="band" preserveAspectRatio="none" viewBox="0 0 1200 54" aria-hidden="true"><rect width="1200" height="54" fill="url(#tapa)"/></svg>
+
+<!-- ================= CLOSE ================= -->
+<section class="on-night close">
+  <div class="wrap reveal">
+    <h2>Trust the way that is already yours.</h2>
+    <p>That was Narokobi's wager: that a people's own philosophy is enough to build a future on. Whether you read it as history, as law, or as a challenge to your own moment, <em>The Melanesian Way</em> asks the same thing it asked in 1980 — do you know the value of what you already carry?</p>
+    <div class="btnrow">
+      <a class="btn" href="https://openlibrary.org/works/OL57386630M" target="_blank" rel="noopener">Find the book</a>
+      <a class="btn btn--ghost" href="#top">Read again from the top</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <h4>About this page</h4>
+        <p class="src">A distilled, one-page reading of Bernard Narokobi's <em>The Melanesian Way</em>, compiled so that anyone can grasp the essentials in a single sitting. It is a summary for learning, not a substitute for the book itself — seek out the original, and the growing scholarship around it.</p>
+      </div>
+      <div>
+        <h4>The book</h4>
+        <ul class="src">
+          <li><em>The Melanesian Way</em>, Bernard Narokobi</li>
+          <li>Institute of Papua New Guinea Studies</li>
+          <li>First published 1980 · rev. 1983</li>
+          <li>187 pp.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sources &amp; further reading</h4>
+        <ul class="src">
+          <li><a href="https://en.wikipedia.org/wiki/Bernard_Narokobi" target="_blank" rel="noopener">Bernard Narokobi — biography</a></li>
+          <li><a href="https://www.tandfonline.com/toc/rjph20/55/2" target="_blank" rel="noopener">The Legacy of B. Narokobi &amp; the Melanesian Way — <em>J. of Pacific History</em>, 2020</a></li>
+          <li>Otto &amp; Thomas, <em>Narratives of Nation in the South Pacific</em> (1997)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="colophon">
+      <div class="mark">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#231a13"/><path d="M32 8 L56 32 L32 56 L8 32 Z" fill="none" stroke="#f4a814" stroke-width="3"/><path d="M32 16 L48 32 L32 48 L16 32 Z" fill="#0e7c86"/><path d="M32 23 L41 32 L32 41 L23 32 Z" fill="#e8481f"/><circle cx="32" cy="32" r="3" fill="#f5ecd9"/></svg>
+        <span>The Melanesian Way</span>
+      </div>
+      <div class="src">Compiled &amp; designed by <a href="https://www.kreativesavages.com" target="_blank" rel="noopener">soxx · Kreative Savages</a> · <a href="https://www.muitech.net" target="_blank" rel="noopener">Muitech Digital</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Scroll reveal
+  (function(){
+    var els = document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      els.forEach(function(e){ e.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold:0.14, rootMargin:'0px 0px -8% 0px' });
+    els.forEach(function(e){ io.observe(e); });
+  })();
+</script>
+</body>
+</html>

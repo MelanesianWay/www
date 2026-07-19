@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="g1" cx="80%" cy="6%" r="70%">
+      <stop offset="0%" stop-color="#f4a814" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#f4a814" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="8%" cy="70%" r="70%">
+      <stop offset="0%" stop-color="#0e7c86" stop-opacity="0.32"/>
+      <stop offset="62%" stop-color="#0e7c86" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="tapa" x="0" y="0" width="120" height="54" patternUnits="userSpaceOnUse">
+      <rect width="120" height="54" fill="#161210"/>
+      <path d="M60 6 L84 27 L60 48 L36 27 Z" fill="none" stroke="#f4a814" stroke-width="2.5"/>
+      <path d="M60 15 L72 27 L60 39 L48 27 Z" fill="#e8481f"/>
+      <circle cx="60" cy="27" r="3" fill="#f5ecd9"/>
+      <path d="M0 27 L14 13 M0 27 L14 41" stroke="#0e7c86" stroke-width="2.5" fill="none"/>
+      <path d="M120 27 L106 13 M120 27 L106 41" stroke="#0e7c86" stroke-width="2.5" fill="none"/>
+      <circle cx="18" cy="8" r="2.4" fill="#f4a814"/>
+      <circle cx="102" cy="8" r="2.4" fill="#f4a814"/>
+      <circle cx="18" cy="46" r="2.4" fill="#e8481f"/>
+      <circle cx="102" cy="46" r="2.4" fill="#e8481f"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="#161210"/>
+  <rect width="1200" height="630" fill="url(#g1)"/>
+  <rect width="1200" height="630" fill="url(#g2)"/>
+
+  <!-- top + bottom pattern bands -->
+  <rect x="0" y="0" width="1200" height="54" fill="url(#tapa)"/>
+  <rect x="0" y="576" width="1200" height="54" fill="url(#tapa)"/>
+
+  <!-- emblem -->
+  <g transform="translate(96,150)">
+    <path d="M40 0 L80 40 L40 80 L0 40 Z" fill="none" stroke="#f4a814" stroke-width="3.5"/>
+    <path d="M40 12 L68 40 L40 68 L12 40 Z" fill="#0e7c86"/>
+    <path d="M40 22 L58 40 L40 58 L22 40 Z" fill="#e8481f"/>
+    <circle cx="40" cy="40" r="5" fill="#f5ecd9"/>
+  </g>
+
+  <!-- eyebrow -->
+  <text x="200" y="182" font-family="DM Mono" font-size="21" letter-spacing="6" fill="#f4a814">PACIFIC PHILOSOPHY · PAPUA NEW GUINEA</text>
+
+  <!-- title -->
+  <text x="94" y="330" font-family="Bricolage Grotesque" font-size="150" fill="#f5ecd9">The <tspan fill="#e8481f">Melanesian</tspan></text>
+  <text x="94" y="452" font-family="Bricolage Grotesque" font-size="150" fill="#f4a814">Way</text>
+
+  <!-- thesis -->
+  <text x="100" y="516" font-family="Newsreader" font-size="34" font-style="italic" fill="#e9ddc6">A whole people already had a philosophy —</text>
+  <text x="100" y="556" font-family="Newsreader" font-size="34" font-style="italic" fill="#e9ddc6">Bernard Narokobi simply gave it a name.</text>
+
+  <!-- byline right -->
+  <text x="1104" y="452" text-anchor="end" font-family="DM Mono" font-size="20" letter-spacing="2" fill="#a2946f">BERNARD NAROKOBI · 1943–2010</text>
+  <text x="1104" y="482" text-anchor="end" font-family="DM Mono" font-size="20" letter-spacing="2" fill="#a2946f">A GUIDED READING · ~8 MIN</text>
+</svg>
